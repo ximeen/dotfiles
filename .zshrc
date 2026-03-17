@@ -114,3 +114,4 @@ export PATH="$N_PREFIX/bin:$PATH"
 # opencode
 export PATH=/home/ximenes/.opencode/bin:$PATH
 alias dotfiles='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
+alias dotfiles='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
